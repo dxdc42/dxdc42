@@ -20,7 +20,7 @@ jobs:
           API_BASE_URL: https://wakatime.com/api
 
           # Content
-          SHOW_TITLE: true
+          SHOW_TITLE: false
           SECTION_NAME: waka
           BLOCKS: "⣀⣄⣤⣦⣶⣷⣿"
           CODE_LANG: c
