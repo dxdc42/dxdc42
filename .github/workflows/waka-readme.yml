@@ -1,9 +1,10 @@
-
 name: Waka Readme
 
 on:
+  # for manual workflow trigger
   workflow_dispatch:
   schedule:
+    # runs at 12 AM UTC (5:30 AM IST)
     - cron: "0 0 * * *"
 
 jobs:
@@ -24,7 +25,7 @@ jobs:
           SECTION_NAME: waka
           BLOCKS: "░▒▓█"
           CODE_LANG: c
-          TIME_RANGE: last_30_days
+          TIME_RANGE: last_7_days
           LANG_COUNT: 5
           SHOW_TIME: true
           SHOW_TOTAL: false
